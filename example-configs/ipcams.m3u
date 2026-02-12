@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 group_id="1" group-title="ipcams",Front Porch
+https://10.69.187.69/flv?port=1935&app=bcs&stream=channel0_main.bcs&user=<username>&password=<password>
+#EXTINF:-1 group_id="1" group-title="ipcams",Garage Outside
+http://10.69.0.42:1984/api/stream.m3u8?src=garage_outside
+#EXTINF:-1 group_id="1" group-title="ipcams",Garage Side
+http://10.69.0.42:1984/api/stream.m3u8?src=garage_side
+#EXTINF:-1 group_id="1" group-title="ipcams",Garage Inside
+http://10.69.0.42:1984/api/stream.m3u8?src=garage_inside
+#EXTINF:-1 group_id="1" group-title="ipcams",Doorbell
+http://10.69.0.42:1984/api/stream.m3u8?src=doorbell
+#EXTINF:-1 group_id="1" group-title="ipcams",Back Porch
+rtsp://<username>:<password>@10.69.187.169:554/Preview_01_main
+#EXTINF:-1 group-title="ipcams",Manatees
+http://10.69.0.42:1984/api/stream.m3u8?src=manatees
