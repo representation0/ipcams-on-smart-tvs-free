@@ -37,7 +37,7 @@ Your file will likely have the same type of stream in it for each camera. I am u
 
 - The back porch stream is an example of an RTSP stream direct from a camera. 
 
-- The last stream is a live stream of manatees that I crated via ffmpeg and go2rtc in order to show a stream playing in Plex/Frigate and not have a screenshot of my security cameras, which show the outside of my house, floating around the internet.  
+- The last stream is a live stream of manatees that I crated via ffmpeg and go2rtc in order to show a stream playing in Plex/Jellyfin and not have a screenshot of my security cameras, which show the outside of my house, floating around the internet.  
 
 ```
 #EXTM3U
