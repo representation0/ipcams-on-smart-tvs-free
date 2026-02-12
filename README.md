@@ -137,7 +137,7 @@ Once you have Dispatcharr setup, log into your Dispatcharr server:
 
 5. The group that was set in your m3u file with the field group-title will be greyed out, you will have to click it to enable it and it will go green, then click save and refresh
 
-    ![](screenshots/dispatch_select_group)
+    ![](screenshots/disptach_select_group.png)
 
 6. The streams will show up under the streams side of the channels menu. You will have to select them and then hit create channels
 
